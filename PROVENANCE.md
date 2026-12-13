@@ -2,7 +2,17 @@
 
 Maintainer and distribution copyright holder: Ynzuses. License: Apache-2.0, with retained component notices. This 1.0.0 group is an ownership and distribution refactor of maintained methods. It does not adopt third-party Skills as original work or ship private documents, full texts, applicant profiles, machine inventories or development Git history.
 
-Member set: `voice-preserving-writing`. Broader subject lists in the historical provenance below describe earlier method development and reviews, not additional bundled members or runtime dependencies. Original component notices and applicable terms are retained. No new upstream license or market comparison was performed as part of grouping.
+Member set: `voice-preserving-writing` and, from 1.1.0, `prose-humanizer`. Broader subject lists in the historical provenance below describe earlier method development and reviews, not additional bundled members or runtime dependencies. Original component notices and applicable terms are retained. No new upstream license or market comparison was performed as part of grouping.
+
+## prose-humanizer (1.1.0)
+
+The instructions, references, checker and tests were written for this distribution. Before writing them, the maintainer read the public documentation of these MIT-licensed projects and recorded ideas to reuse: blader/humanizer, op7418/Humanizer-zh, hardikpandya/stop-slop, AIScientists-Dev/academic-humanizer, conorbronsdon/avoid-ai-writing, MrGeDiao/shuorenhua, junbolian/Academic-Humanizer, matsuikentaro1/humanizer_academic, JensHeitmann/humanizer-stack, Haojae/scipilot-writing-skill and gabelul/slopbuster. Ideas such as treating a match as a candidate, the order in which constraints are resolved, and the should-change versus keep evaluation design were re-expressed in new text. No instruction text or code was copied from these projects.
+
+Lexicon entries marked `JB` (junbolian/Academic-Humanizer) and `HZ` (op7418/Humanizer-zh) are derived from those projects' word and phrase lists. Their MIT notices are retained in [LICENSES/](LICENSES/) and listed in [NOTICE](NOTICE). Entries marked `K25` come from the excess-vocabulary findings of Kobak et al. (2025), and entries marked `WP` from the Wikipedia guide "Signs of AI writing". Entries marked `OBS` are the maintainer's own observations, kept only after local calibration.
+
+Measured findings from larashero3-dotcom/lieflat-less-ai-tone (CC BY-NC 4.0) are cited with attribution in `references/not-reasons-to-change.md` and `references/zh-patterns.txt`. No text from that project is included. Scripts from third-party projects were not run.
+
+The calibration corpus and the evaluation records (synthetic cases, all arm outputs and judge scores) are kept by the maintainer and are not distributed. Published academic texts in the corpus are used only for aggregate rates; no passage from them appears in this distribution. All examples in the references are synthetic.
 
 ## Pre-stable provenance record
 

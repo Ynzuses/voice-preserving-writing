@@ -1,0 +1,262 @@
+CHINESE PATTERNS
+================
+
+Read with shared-patterns.md. Pattern IDs are the same as in that file and in
+scripts/check_prose.py. This file holds the Chinese trigger forms, the
+Chinese-specific patterns (Z1-Z9) and examples. Explanations are in English;
+trigger forms and examples are in Chinese because they are the data the rules
+match.
+
+Tier labels: STRONG = edit on one sighting after checking the keep conditions.
+WEAK = edit only with a second, different weak pattern in the same paragraph or
+a document density alert. REPORT = list for the author; not an edit reason in
+cleanup mode. NOT A REASON = measured as at least as common in human academic
+Chinese; never edit for this alone.
+
+Contents: A staging · B rhythm · C inflation · D formatting and punctuation ·
+E chat and work-log residue · Z Chinese-specific · examples
+
+
+A. STAGING INSTEAD OF STATING
+-----------------------------
+
+A1 Contrast with no real holder (STRONG)
+  Triggers: 不是……而是…… / 并非……而是…… / 不在于……而在于…… /
+            与其说……不如说…… / 看似……实则…… / 不仅是……更是…… / 说到底
+  Keep: the rejected view is held by a cited study, a stated assumption or a
+        hypothesis the data test; or it is a live alternative, a cause,
+        step or method a reader could reasonably suspect. Ruling it out is
+        a claim: keep the sentence and remove only the staging around it
+        (值得注意的是). Do not soften it into 比……更: that weakens the claim.
+  Before: 这种差异并非偶然，而是由参考面板的构成决定的。
+  After:  这种差异由参考面板的构成决定。
+  Keep:   误差主要来自比对步骤，而不是基因型判定步骤。（两个步骤正文都讨论过）
+  Keep:   与王等（2019）不同，本研究不假定种群封闭。
+
+A2 Cue and conclusion colons (STRONG)
+  Triggers: 一句话总结： / 核心是： / 关键在于： / 结论很简单： / 答案是： /
+            原因很简单： / 简而言之： / 换句话说： / 真相是： / 重点是：
+  Keep: colons for definitions, quotations, equations, the parts of a general
+        statement (模型包括两部分：测量模型和结构模型), and a list the sentence
+        has motivated. Colon lines that only introduce a list are common in
+        human Chinese; leave them. GB/T 15834 general-to-specific colons stay.
+  Before: 原因很简单：低深度样本的杂合位点读数不足。
+  After:  低深度样本的杂合位点读数不足。
+
+A3 One-line closers (NOT A REASON in academic Chinese)
+  Short final paragraphs were more common in the human journal corpus than in
+  model text. Act only on a closing maxim that restates the paragraph as a
+  moral (这正是……的意义所在。) and co-occurs with another weak pattern.
+
+A4 Formulaic openers (WEAK) and spoken openers (STRONG)
+  Formulaic: 近年来，……受到广泛关注 / 随着……的快速发展 / 在……的背景下
+  Spoken:    说白了 / 说穿了 / 先说结论 / 讲真 / 坦白说
+  Keep: a background clause that states a real trend with its source, or a
+        cause the argument uses.
+  Before: 随着高通量测序技术的快速发展，基因型填充受到越来越多的关注。
+  After:  低深度测序降低了每个样本的成本，但需要填充才能得到可用的基因型。
+          (Only when the second sentence is already in the text. Never write
+          a new claim to replace an opener; delete the opener instead.)
+
+A5 Arguing with no one (WEAK; reading only)
+  Triggers: 这并不是说…… / 需要澄清的是 / 本文无意…… repeated / 超出本文范围
+            repeated.
+  Keep: a real limitation or a reviewer's stated concern.
+
+
+A6 Count announcements (WEAK; reading only)
+  Triggers: 这主要有三方面原因。 / 需要说明以下几点。 / 该方法具有四个特点。
+  The checker has no Chinese rule for these, so they were not measured.
+  Fold the count into the sentence that states the items, or start with the
+  first item. Removing a count word shows up in compare as a lost number;
+  confirm that it is the only one.
+  Keep: counts the reader needs for a long enumeration, genre conventions
+        (本研究的主要贡献有三点), and counts that are results.
+
+B. MECHANICAL RHYTHM
+--------------------
+
+B1 Repeated sentence skeletons (WEAK; act on a run of three)
+  Adjacent sentences with the same clause order, comma count and opening
+  character. Measured at about 1.6 times the human rate for pairs and
+  2.75 times for runs of three in Chinese non-fiction (lieflat, second round).
+  Keep: enumerated steps, matched comparisons, parallel items within a sentence.
+
+B2 Enumerations with the enumeration comma (WEAK; density only)
+  Triggers: a clause with three or more items joined by 、, especially abstract
+            items or four-character phrases (科学、合理、高效、可持续).
+  Most enumerations in academic Chinese carry content (datasets, variables,
+  sites, species). Act only on abstract filler lists or four-character
+  parallelism that makes one point.
+  Before: 该方法具有准确、高效、稳健、可扩展等优点。
+  After:  该方法在三个数据集上的准确率均高于对照，运行时间约为其一半。
+          (Only when those results are in the text. Otherwise: 该方法准确且
+          运行较快，具体比较见表 2。 or report that the claim needs results.)
+
+B3 Additive connective runs (WEAK)
+  Triggers: consecutive sentences or paragraph openings with 此外 / 另外 /
+            同时 / 与此同时 / 而且 / 再者 / 除此之外 / 不仅如此 / 更重要的是.
+  Keep: 因此 / 然而 / 由于 / 但是 / 相反 and other connectives that state a
+        logical relation. Spoken connectives are more common in human writing;
+        do not delete them by default.
+
+B4 Dashes (WEAK; density alert)
+  Triggers: —— used as a universal connector, several per paragraph. Measured
+  per 1,000 characters in Chinese non-fiction: Claude 4.25, DeepSeek 5.16,
+  GPT 0.11, human 0.80 (lieflat). In local calibration on academic Chinese,
+  Claude text used dashes at the human journal rate and GPT text at 0.7 times
+  it, so a single dash is no evidence; the density alert (1.2 per 1,000
+  characters) sits above every human document measured. Replace with ，：（）
+  or a full stop, chosen by the relation. Keep dashes the venue or author uses for explanation at a
+  human rate, and dashes in ranges written with a dash.
+
+B5 Stacked hedges (WEAK)
+  Triggers: 可能……或许 / 在一定程度上可能 / 大概也许
+  Edit: keep one marker at the strength the evidence supports.
+
+
+C. INFLATION AND BORROWED AUTHORITY
+-----------------------------------
+
+C1 Stock vocabulary (WEAK; see assets/lexicon-zh.tsv)
+  marker and phrase entries are weak; common entries count only toward
+  density.
+
+C2 Significance inflation (WEAK)
+  Triggers: 具有重要的理论和现实意义 / 为……提供了新思路 / 填补了……空白 /
+            奠定了……基础 / 开辟了……新途径 / 标志着……新阶段 / 彰显了…… /
+            具有里程碑意义
+  Edit: delete the evaluation only when it says nothing beyond "this
+  matters". When it names a use, an implication or a recommendation, keep
+  that content as a plain statement at the same strength:
+    为抗病品种选育提供了新思路
+    -> 可供抗病品种选育参考
+  A replacement is never stronger than the original (具有重要作用 becomes
+  影响, not 决定). 填补空白 is a novelty claim: keep it only when the text
+  shows the search; otherwise report it.
+
+C3 Vague attribution (REPORT)
+  Triggers: 研究表明 / 有学者认为 / 大量文献指出 with no citation in the
+  sentence. Human journal Chinese uses these often before a citation list;
+  the checker skips hits with a nearby citation. Never invent a source and
+  never turn an attributed view into the author's assertion; report that a
+  citation is needed.
+
+C4 Promotional and novelty padding (WEAK)
+  Triggers: 首次 repeated / 国内外尚无 / 前所未有 / 颠覆性 / 革命性
+
+
+D. FORMATTING AND PUNCTUATION
+-----------------------------
+
+D1 Bold labels in prose (WEAK): **结论：** …… paragraphs.
+D2 Markdown residue in Word-bound text (STRONG in word mode).
+D3 Half-width punctuation between Chinese characters (NOT A REASON in md and
+   plain mode; STRONG in word mode only when the document otherwise uses
+   full-width punctuation). Some journals typeset half-width comma plus space
+   by house style; match the document's majority.
+
+
+E. CHAT AND WORK-LOG RESIDUE
+----------------------------
+
+E1 Chatbot residue (STRONG)
+  Triggers: 好问题 / 希望以上内容对您有帮助 / 如有疑问欢迎随时 / 作为AI /
+            我很乐意 / 以下是为您
+E2 Meta-narration and announced emphasis (WEAK)
+  Triggers: 本节将 / 下面将 / 接下来我们来 / 如前所述 / 本文结构安排如下 /
+            值得注意的是 / 需要指出的是 / 综上所述 (outside the conclusion)
+  Keep: the thesis roadmap a university template requires; 综上所述 opening a
+  real conclusion.
+E3 Work-log framing (WEAK; REPORT in cleanup)
+  Triggers in reader-facing text: 审计 / 台账 / 核验 / 校验脚本 / 流水线 /
+  管线 / 健全性检查 / 兜底 / 护栏 / 收据 / 冻结 / 回归测试 / 候选版本, script
+  and file names, accounts of reruns.
+  Edit (polish): replace the framing word with the plain operation
+  (健全性检查 -> 质量检查, 记入台账 -> 记录). Keep script, file and tool
+  names, reruns and their reasons, and every value a result depends on.
+  Keep: field terms (生物信息学流程 when the paper is about the workflow) and
+  documents whose subject is the process.
+E4 Coined labels (WEAK): 可信层 / 治理闭环 / 认证协议 for an ordinary step.
+E5 Talk about the previous draft (STRONG in the body)
+  Triggers: 上一版 / 本次修改 / 修改后的版本 / 已根据意见修改 / 刚补充的
+
+F1 Messages to a supervisor or co-author (structure; polish only with
+   authority to reorganize)
+  Keep every reason the request rests on, including a recap of what the
+  reader said when it is the reason (您提到……，所以我……). Cut pleasantries
+  that repeat (a second 谢谢 or 辛苦了 after thanks were already given).
+  改简洁一点 is not authority to reorder the message.
+
+
+Z. CHINESE-SPECIFIC
+-------------------
+
+Z1 Long premodifier before the head noun (NOT A REASON alone in academic text)
+  The checker reports two or more 的 with 15 or more characters before a short
+  head noun. The human journal corpus has more of these than model text, so
+  split one only when the reader cannot find the head noun, and usually as
+  part of a polish.
+  Before: 基于低深度全基因组重测序数据的不依赖参考面板的快速基因型填充方法
+          在养殖群体中的应用
+  After:  一种不依赖参考面板的快速基因型填充方法，用于养殖群体的低深度
+          全基因组重测序数据
+
+Z2 当……时 frames (NOT A REASON alone)
+  Triggers: 当 + 4 to 40 characters + 时，, excluding mathematical conditions.
+  Local calibration found these at 0.7 times the human journal rate overall
+  (Claude text 0.3 times, GPT text 2 times), so the checker lists them as
+  context. Rewrite one only in a polish, or when several stack in one
+  paragraph and hide the condition: 若 / 在……时 / a plain condition. Keep
+  当且仅当 and conditions with formulas.
+
+Z3 Topic shells (WEAK)
+  Triggers: 对于……来说 / 对……而言 / 就……而言 at a sentence start.
+  Keep: a real contrast between topics (对种群A而言……，对种群B而言……).
+
+Z4 Commentary openers for a paragraph (WEAK)
+  Triggers: 值得注意的是 / 更重要的是 / 关键在于 / 问题在于 / 不难看出 /
+            显然 / 可以看出 at a paragraph start with no anaphor (这 / 该 /
+            上述) linking it to the previous paragraph.
+
+Z5 Cascaded 的 (NOT A REASON alone)
+  Three or more 的 in one phrase. More common in the human corpus. Fix only
+  when it makes the reference ambiguous.
+
+Z6 进行 + verb (NOT A REASON alone)
+  进行分析 / 进行比较 / 进行了优化. Human academic Chinese uses this far more than
+  model text. Leave it unless the user asks for tighter prose.
+
+Z7 Persona metaphors (WEAK)
+  Triggers: 像一位导师 / 如同一个守门人 / 好比一名侦探 for a method or tool.
+  Keep: ordinary metaphors and questions in the body; both are more common in
+  human writing.
+
+Z8 Translationese (WEAK)
+  Triggers: sentence-initial 作为…… frames that delay the subject; 被 stacking
+  where the agent is known; 一个 before abstract nouns (一个重要的问题);
+  使得……得以. Do not remove ordinary passives; methods sections use them.
+
+Z9 Long sentences (NOT A REASON alone)
+  The checker lists sentences above 90 characters. Human academic Chinese has
+  more of them. Split only when two claims with different evidence share one
+  sentence or the subject is lost.
+
+
+EXAMPLES
+--------
+
+Cleanup, one paragraph:
+  Before: 值得注意的是，本研究不仅是对现有方法的简单比较，更是对填充精度
+          影响因素的系统梳理。结果表明，参考面板规模、测序深度、群体结构
+          等因素共同影响填充精度，为后续研究提供了重要参考。
+  After:  本研究比较了现有方法，并分析了影响填充精度的因素。结果表明，参考
+          面板规模、测序深度、群体结构等因素共同影响填充精度。
+  Why:    Z4/E2 opener deleted; A1 contrast stated as the plain claim; C2
+          evaluative tail deleted. The enumeration lists real factors and
+          stays unchanged, including 等, which marks the list as open.
+
+Keep, human pattern that is not a finding:
+  当测序深度低于0.5×时，杂合位点的检出率明显下降，因此本研究将深度下限
+  设为1×。
+  Why: Z2 frame with a numeric condition, followed by the decision it caused.

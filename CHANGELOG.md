@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 - 2026-12-14
+
+Minor release. Adds the `prose-humanizer` member: a final-pass editor for finished Chinese and English academic and formal prose that removes AI-associated patterns with minimal, rule-backed edits. It ships pattern references for both languages, measured "not a reason to change" decisions, two lexicons and a standard-library checker (`check_prose.py audit` and `compare`) with unit tests. `voice-preserving-writing` changes only its version metadata and one optional composition sentence. Third-party MIT notices for derived lexicon entries are retained in `LICENSES/`. Both members now open their report with unresolved uncertainty, missing material and decisions left to the user, and the installation guide shows how to add that reporting rule to an agent's user-level instructions.
+
 ## 1.0.1 - 2026-11-11
 
 Documentation patch: installation and invocation guidance now covers Claude Code (`--agent claude-code`, invocation by name) alongside Codex, and fixed-tag links, the installer pin and asset names refer to v1.0.1. No member instruction, script, test, template or schema changes beyond the version metadata.

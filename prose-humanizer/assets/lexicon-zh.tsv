@@ -1,0 +1,45 @@
+term	tier	family	source	note
+re:近年来[，,]?[^。；]{0,30}(?:受到|引起|获得)(?:了)?[^。；]{0,8}(?:广泛|越来越多|日益|高度)[^。；]{0,4}(?:关注|重视)	phrase	A4	JB	Formulaic opener; start with the specific problem
+re:随着[^，。；]{1,20}(?:的)?(?:快速|迅速|飞速|不断|蓬勃)发展	phrase	A4	JB	Formulaic opener; keep when the trend is causal content
+re:在[^，。；]{1,16}的(?:时代)?背景下	phrase	A4	HZ	Formulaic opener; keep when it carries information
+re:具有(?:十分|非常|极其)?重要的?(?:(?:理论|现实|实践|学术|应用|指导)(?:和|与|及|、)?)*(?:意义|价值)	phrase	C2	JB	Significance boilerplate; state the result and its condition
+re:填补了[^。；]{0,20}(?:空白|缺口)	phrase	C2	JB	Novelty claim; needs evidence
+re:(?:为|给)[^。；]{1,24}提供了?(?:新的?|有益的|重要的?)?(?:思路|视角|参考|借鉴|依据|支撑)	phrase	C2	JB	Significance boilerplate; say what it supports
+re:奠定了[^。；]{0,16}基础	phrase	C2	JB	Significance boilerplate
+re:开辟了[^。；]{0,16}(?:新方向|新途径|新领域|新路径)	phrase	C2	JB	Significance boilerplate
+re:标志着[^。；]{0,20}(?:新时代|新阶段|里程碑|新纪元)	phrase	C2	HZ	Significance inflation
+re:(?:彰显|凸显|体现)了[^。；]{0,20}(?:价值|追求|实力|决心|重要性)	phrase	C2	HZ	Evaluative tail; keep real purpose or result
+re:具有里程碑(?:式的|意义)	phrase	C2	HZ	Significance inflation
+re:迈出了[^。；]{0,10}(?:一步|步伐)	phrase	C2	OBS	Significance inflation
+值得注意的是	phrase	E2	JB	Announced emphasis; state the fact
+需要指出的是	phrase	E2	JB	Announced emphasis
+不难发现	phrase	E2	JB	Announced emphasis
+显而易见	phrase	E2	JB	Announced emphasis
+众所周知	phrase	C3	JB	Unsourced appeal to common knowledge
+毋庸置疑	phrase	C3	JB	Unsourced certainty
+re:深入(?:探讨|剖析|分析|研究)	phrase	C1	HZ	Usually just discusses or analyses
+赋能	marker	C1	JB	Buzzword; state the mechanism
+抓手	marker	C1	JB	Buzzword
+底层逻辑	marker	C1	JB	Buzzword
+顶层设计	marker	C1	JB	Buzzword outside policy text
+痛点	marker	C1	JB	Buzzword
+护城河	marker	C1	JB	Buzzword
+双刃剑	marker	C1	JB	Figurative label
+组合拳	marker	C1	JB	Buzzword
+re:深耕	marker	C1	JB	Buzzword
+re:破局	marker	C1	JB	Buzzword
+re:全方位	marker	C1	JB	Size word without content
+re:多维度	marker	C1	JB	Size word; name the dimensions
+re:深度融合	marker	C1	JB	Buzzword
+re:新范式	marker	C2	JB	Needs evidence
+re:新赛道	marker	C1	JB	Buzzword
+re:无缝	marker	C1	HZ	Promotional
+re:至关重要	common	C1	HZ	Density only
+re:打造	common	C1	JB	Density only
+re:助力	common	C1	JB	Density only
+re:打通	common	C1	JB	Density only
+re:闭环	common	C1	JB	Keep as a control-theory term
+re:生态(?!学|系统|位|型|环境|因子|过程|功能|适应|效应|风险|安全|保护|修复|恢复|区|特征|学报)	common	C1	JB	Figurative outside ecology; density only
+re:画像(?!法)	common	C1	JB	Figurative outside defined uses; density only
+re:不仅如此	common	B3	OBS	Additive connective; density only
+re:进一步(?:地)?	common	C1	OBS	Density only

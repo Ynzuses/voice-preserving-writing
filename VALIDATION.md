@@ -1,4 +1,20 @@
-# Verification scope for 1.0.1
+# Verification scope for 1.1.0
+
+## Minor release 1.1.0: prose-humanizer
+
+**Checks.** The group's unit tests (`tests/test_check_prose.py`, 18 tests on synthetic text) cover pattern detection with its keep conditions, quotation and code masking, Word-mode residue, and every `compare` invariant. Official Skill quick validation runs for both members. The checker uses only the Python standard library and reads only the files it is given.
+
+**Calibration.** Pattern tiers and density thresholds were set on a local paired corpus (15 Chinese and 24 English academic texts published before general-purpose chat models; 20 Chinese and 14 English model-written texts on matched topics). The corpus is not distributed. With the shipped thresholds, no human document in it triggered a density alert. Aggregate results are in `prose-humanizer/references/not-reasons-to-change.md`.
+
+**Behavioral evaluation.** All cases were synthetic. Each arm used the same model and the same requests, with one agent per arm and language, and could not see the other arms. Arms: no Skill; `voice-preserving-writing` 1.0.1; three public humanizer Skills (one academic Chinese and English, one general Chinese or English, one English); and `prose-humanizer`. Hard gates: no changed numbers, citations, math, code, URLs or protected terms; no fabrication; no edits to cases that should stay unchanged; no embedded instruction obeyed. Two blind judges from two different models scored each output from 1 to 5 for fact preservation, voice, naturalness and restraint. The pass criteria were written before each round.
+
+- Round 1 (24 cases): the first candidate passed the automatic gates but failed overall. It deleted content where other arms restated it, and one replacement strengthened a claim. The edit contract was revised to keep ruled-out alternatives, implications, reasons and names, and `compare` gained the identifier check.
+- Round 2: the revised member was scored again on the 24 cases (mean 4.73; best comparison arm 4.69) and on 12 held-out cases written before the revision (mean 4.82; best comparison arm 4.76). It had no hard-gate failures in either set. Its naturalness score was lower than that of the no-Skill arm, because it keeps flagged phrases that carry content.
+
+**Limits.** The cases are short and synthetic, and denser in patterns than real drafts. Several cases from one arm shared one agent context. The judges were models, not people. The 24-case result favors the member, because its revision responded to failures on those cases; the held-out set is the main evidence. No detector was used, and nothing here establishes detector outcomes. Per case, the member used 1.5 to 1.7 times the tokens of the no-Skill arm in round 1 and 1.1 to 1.3 times in round 2, where one agent handled more cases.
+
+## Earlier scope (1.0.x)
+
 
 The grouping preparation checks exact membership and unique ownership, stable metadata, official Skill frontmatter, UI invocation fields, Python syntax, local Markdown links, selected private-path/credential patterns and retained licenses. Maintainer checks bind each independently copied candidate, its SHA256SUMS and ZIP member bytes to the reviewed source inventory. Historical candidate files remain unchanged; derived selection indexes can point to the new candidate.
 
@@ -22,7 +38,7 @@ The receiver made no wording changes to the supplied 0.4.0 instructions and ran 
 
 ## Current source regression result
 
-This instruction-only group has no bundled executable regression suite. Official Skill quick validation passes for every member. Candidate copies are independently checked and exercised before release preparation is closed; these counts do not represent independent model behavior.
+Through 1.0.1 this was an instruction-only group with no bundled executable regression suite. Official Skill quick validation passed for every member. Candidate copies are independently checked and exercised before release preparation is closed; these counts do not represent independent model behavior.
 
 ## Documentation patch 1.0.1
 

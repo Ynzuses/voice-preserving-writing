@@ -1,0 +1,60 @@
+term	tier	family	source	note
+re:delv(?:e|es|ed|ing)	marker	C1	K25	Rare word with the strongest excess usage in 2024 PubMed abstracts
+re:underscor(?:e|es|ed|ing)	marker	C1	K25	Strong excess usage; keep for literal underlining
+re:showcas(?:e|es|ed|ing)	marker	C1	K25	Strong excess usage
+intricate	marker	C1	K25	Excess style word
+re:intricac(?:y|ies)	marker	C1	K25	Excess style word
+tapestry	marker	C1	WP	Figurative stock noun
+testament	marker	C1	WP	"a testament to"
+re:meticulous(?:ly)?	marker	C1	K25	Excess style word
+re:pivotal	marker	C1	WP	Use the actual effect or rank
+re:foster(?:s|ed|ing)?	marker	C1	WP	Usually means encourage or support
+realm	marker	C1	WP	Usually means field or area
+re:seamless(?:ly)?	marker	C1	WP	Promotional
+re:harness(?:es|ed|ing)?	marker	C1	WP	Usually means use
+multifaceted	marker	C1	WP	Name the facets or drop
+holistic	marker	C1	WP	Keep where defined in the field
+paramount	marker	C1	WP	Usually means important
+invaluable	marker	C1	WP	Promotional
+re:commendable	marker	C1	WP	Evaluative
+re:groundbreaking	marker	C4	WP	Promotional; needs evidence
+re:transformative	marker	C4	WP	Promotional; needs evidence
+re:unparalleled	marker	C4	WP	Promotional; needs evidence
+re:cutting-edge	marker	C4	WP	Promotional
+re:game-?changer	marker	C4	WP	Promotional
+re:navigat(?:e|es|ed|ing) (?:the )?(?:complexit|challenges|landscape)	phrase	C1	WP	Figurative; state the task
+re:(?:the )?(?:evolving|ever-changing|complex) landscape	phrase	C1	WP	Figurative; keep "fitness landscape", "loss landscape"
+re:(?:a|an) (?:crucial|critical|pivotal|vital|important) (?:step|role) (?:toward|towards|in)	phrase	C2	WP	Significance claim without content
+re:plays? (?:a|an) (?:crucial|critical|pivotal|vital|key|central|important|significant) role	phrase	C2	JB	Say what it does
+re:pav(?:e|es|ed|ing) the way	phrase	C2	WP	Significance claim without content
+re:shed(?:s|ding)? (?:new )?light on	phrase	C2	JB	Say what was found
+re:bridg(?:e|es|ed|ing) the gap	phrase	C2	JB	Say which gap and how
+re:open(?:s|ed|ing)? (?:up )?new avenues	phrase	C2	JB	Significance claim without content
+re:(?:a|an) new paradigm	phrase	C2	JB	Needs evidence
+re:marks? a (?:significant|pivotal|major|new) (?:milestone|shift|step|moment)	phrase	C2	WP	Significance claim
+re:(?:in|with) the (?:rapidly )?(?:evolving|changing) (?:world|field|landscape)	phrase	A4	WP	Formulaic opener
+re:in recent years,? (?:\w+ ){0,4}(?:has|have) (?:attracted|received|gained|drawn) (?:increasing|growing|considerable|significant|much) attention	phrase	A4	JB	Formulaic opener; start with the problem
+re:with the rapid development of	phrase	N3	JB	Formulaic opener; also a calque from Chinese
+re:it is (?:worth|important to) not(?:e|ing) that	phrase	E2	JB	Announced emphasis
+re:it should be noted that	phrase	E2	JB	Announced emphasis
+re:(?:interestingly|importantly|notably),	phrase	E2	JB	Announced emphasis at clause start
+re:to the best of our knowledge	phrase	C4	JB	Novelty padding; keep once where a search was done
+re:for the first time	phrase	C4	JB	Novelty claim; needs a literature search
+re:(?:rich|valuable|deep|novel) insights?	phrase	C2	JB	Say what was learned
+re:a (?:delicate|nuanced) (?:balance|interplay)	phrase	C1	JB	Name the trade-off
+re:(?:a|the) (?:double-edged sword|silver bullet|holy grail|cornerstone|linchpin)	phrase	C1	JB	Figurative label
+re:through the lens of	phrase	C1	JB	Figurative
+re:(?:at|lies at) the (?:heart|core) of	phrase	C1	JB	Figurative
+re:unlock(?:s|ed|ing)? (?:the )?(?:potential|power)	phrase	C1	WP	Figurative and promotional
+crucial	common	C1	K25	Ordinary word with excess usage; density only
+comprehensive	common	C1	K25	Ordinary word with excess usage; density only
+re:enhanc(?:e|es|ed|ing)	common	C1	K25	Density only
+re:insights?	common	C1	K25	Density only
+notably	common	C1	K25	Density only
+additionally	common	B3	K25	Density only; see additive-connective runs
+re:robust(?:ly|ness)?	common	C1	WP	Keep where it is a technical property
+re:leverag(?:e|es|ed|ing)	common	C1	WP	Means use, except in finance and mechanics
+re:nuanced	common	C1	WP	Density only
+re:landscape	common	C1	WP	Density only; literal and technical uses common
+re:streamlin(?:e|es|ed|ing)	common	C1	WP	Density only
+re:empower(?:s|ed|ing)?	common	C1	WP	Density only

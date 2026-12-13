@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prose Humanizer"
+  short_description: "Remove AI writing habits from Chinese or English prose"
+  default_prompt: "Use $prose-humanizer to clean up this finished text: remove AI-associated writing patterns with minimal edits, keep every fact, number, citation and qualifier, and report what changed."
+policy:
+  allow_implicit_invocation: true

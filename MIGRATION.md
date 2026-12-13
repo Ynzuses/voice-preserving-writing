@@ -1,3 +1,9 @@
+# Upgrading to 1.1.0
+
+1.1.0 adds the `prose-humanizer` member. No Skill ID, behavior or interface of `voice-preserving-writing` changes; its SKILL.md gains a version line and one optional sentence. Installing with `--skill "*"` now installs both members. To keep only the original member, install with `--skill voice-preserving-writing`. Neither member depends on the other.
+
+If you already use another humanizer Skill, check its trigger description before you enable both, so that one request does not activate two editors.
+
 # First stable grouping
 
 The former eight-Skill research package mixed general science, genomics and project infrastructure. Stable distributions are now selected by user goal. Skill IDs and schema versions are preserved; only their owning group changes where shown.

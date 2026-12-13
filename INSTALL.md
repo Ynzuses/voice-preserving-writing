@@ -1,6 +1,6 @@
 # Voice-Preserving Writing: installation and deployment
 
-This guide uses the Vercel `skills` CLI behind [skills.sh](https://skills.sh/docs/cli). Commands pin the installer to `skills@1.7.4`; the product tag is `v1.0.1`. These are independent versions. Remote commands require the repository and tag to have been published. Before that, use the local-directory route below.
+This guide uses the Vercel `skills` CLI behind [skills.sh](https://skills.sh/docs/cli). Commands pin the installer to `skills@1.7.4`; the product tag is `v1.1.0`. These are independent versions. Remote commands require the repository and tag to have been published. Before that, use the local-directory route below.
 
 ## 1. Prepare the environment and inspect existing installations
 
@@ -19,22 +19,22 @@ The first npx run may ask to download the CLI. Inspect existing Skills with the 
 ## 2. Inspect members, then install
 
 ```sh
-npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.0.1 --list
-npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.0.1 --skill "*" --agent codex
+npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.0 --list
+npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.0 --skill "*" --agent codex
 ```
 
 For Claude Code, use `--agent claude-code` instead of `--agent codex`; the destinations are listed in the table below.
 
-Expect **1** members: `voice-preserving-writing`. `--skill "*"` selects this group's members. Avoid `--all` here because it also selects all agents. Review the destination and installation method in the interactive prompts.
+Expect **2** members: `voice-preserving-writing` and `prose-humanizer`. `--skill "*"` selects this group's members. Avoid `--all` here because it also selects all agents. Review the destination and installation method in the interactive prompts.
 
 To select one member or install the group for your user account:
 
 ```sh
-npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.0.1 --skill voice-preserving-writing --agent codex
-npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.0.1 --skill "*" --agent codex --global
+npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.0 --skill voice-preserving-writing --agent codex
+npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.0 --skill "*" --agent codex --global
 ```
 
-`--global` makes the installation available across projects; omitting it selects the current project. Keep double quotes around the star in PowerShell and common Unix shells. `/tree/v1.0.1` selects the Git tag. Do not append `@1.0.1` to a repository shorthand to mean a product version: the CLI also uses `@` to select a Skill.
+`--global` makes the installation available across projects; omitting it selects the current project. Keep double quotes around the star in PowerShell and common Unix shells. `/tree/v1.1.0` selects the Git tag. Do not append `@1.1.0` to a repository shorthand to mean a product version: the CLI also uses `@` to select a Skill.
 
 ## 3. Choose an agent and installation method
 
@@ -49,7 +49,7 @@ The CLI supports symbolic links and copies. Add `--copy` when links are unavaila
 
 ## 4. Use a release ZIP or local checkout
 
-Download `voice-preserving-writing-1.0.1.zip`, verify it against the companion `.sha256` file, and extract it. A complete checkout of the fixed tag also works. Install the member directories rather than treating the whole repository as one Skill. Replace this example with the actual extracted group directory:
+Download `voice-preserving-writing-1.1.0.zip`, verify it against the companion `.sha256` file, and extract it. A complete checkout of the fixed tag also works. Install the member directories rather than treating the whole repository as one Skill. Replace this example with the actual extracted group directory:
 
 ```sh
 npx skills@1.7.4 add "./voice-preserving-writing" --list
@@ -62,7 +62,7 @@ The custom asset contains `SHA256SUMS` and `RELEASE_MANIFEST.json`. GitHub's aut
 
 ## 5. Prepare runtime dependencies
 
-The text workflow needs no dedicated runtime library. Supply author materials, the intended reader, and the purpose in the actual task. Compose with available document or evidence capabilities when needed.
+The text workflows need no dedicated runtime library. The optional `prose-humanizer` checker (`scripts/check_prose.py`) runs on Python 3 with the standard library only and reads only the files you name; without Python, the Skill applies the same decisions by reading. Supply author materials, the intended reader, and the purpose in the actual task. Compose with available document or evidence capabilities when needed.
 
 The CLI installs member directories. It does not run pip, install Office, connect accounts, or copy group-root support kits. Retain the full checkout or extracted group when using root-level requirements files and test kits. Select execution tools from the actual task environment.
 
@@ -84,6 +84,16 @@ npx skills@1.7.4 remove voice-preserving-writing --agent codex
 ```
 
 Add `--global` when removing a user-wide installation. Remove only the intended member. `check` inspects upstream state; it does not establish compatibility. For a pinned tag, review the new release, then explicitly run `add` against its new `/tree/vX.Y.Z` URL using the same scope. Retain the previous ZIP, lock file, and local changes for rollback. Branch-tracking users can review and run `npx skills@1.7.4 update <skill-name> --project` or `--global`; automatic updates are not a version pin.
+
+## Optional: a reporting rule for every task
+
+A Skill's instructions apply only while it is loaded, and installing Skills does not change your agent's own settings. If you want every task, including those that load no Skill, to open its final report with unresolved gaps, add this to your agent's user-level instructions yourself:
+
+```text
+When a task ends with anything unresolved, start the final report with it, before the results: missing or unreadable files or inputs, checks that were skipped or failed, assumptions made in place of my input, and decisions only I can make. For each, say what it affects and what would close it.
+```
+
+For Claude Code, use `~/.claude/CLAUDE.md` or a file in `~/.claude/rules/`; for Codex, `~/.codex/AGENTS.md`; other agents have their own user-level instruction file. The members of this group already apply the rule to the reports they produce.
 
 ## Privacy, license, and help
 

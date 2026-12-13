@@ -6,5 +6,20 @@ Apache-2.0 distribution. Component attribution and permission notices remain app
 voice-preserving-writing
 Copyright 2026 Ynzuses
 
+prose-humanizer
+Copyright 2026 Ynzuses
+
 Licensed under the Apache License, Version 2.0.
+
+prose-humanizer/assets/lexicon-en.tsv and prose-humanizer/assets/lexicon-zh.tsv
+include entries derived from the following works under the MIT License. The
+source column of each lexicon marks those entries (JB and HZ). The copyright and
+permission notices are retained in full in the LICENSES directory:
+
+- junbolian/Academic-Humanizer, Copyright (c) 2026 Junbo Lian, with the
+  further notices in that license.
+  LICENSES/MIT-junbolian-Academic-Humanizer.txt
+- op7418/Humanizer-zh, Copyright (c) 2026 歸藏.
+  LICENSES/MIT-op7418-Humanizer-zh.txt
+
 Third-party dependencies retain their respective licenses.

@@ -2,7 +2,7 @@
 name: voice-preserving-writing
 description: "Draft from user-supplied material or revise academic and professional prose while preserving the writer's reasoning and voice. Use for drafts, notes, approved sources, rubric-based short answers, feedback or explicit voice evidence. Do not use it to evade authorship checks or conceal generated text."
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # Voice-Preserving Writing
@@ -36,6 +36,8 @@ Choose the actual mode: constrained drafting, minimal edit, user-edit calibratio
 For a short open-ended prompt, an applied proposal, or a request to rebuild an unsuccessful answer, read [short-applied-answers.md](references/short-applied-answers.md). Use the brief and evidence to constrain the reasoning before polishing sentences.
 
 When the authoritative edits or comments are inside a Word or PDF artifact, compose with the appropriate document-delivery skill to inspect and preserve the actual markup and file structure. This skill governs the reasoning, voice, and prose revision; it does not replace binary document engineering or render verification.
+
+For a final pass on finished text, `prose-humanizer` from the same group can remove AI-associated surface patterns with minimal edits and an invariant check. It is optional.
 
 ## Calibrate from User Edits
 
@@ -79,6 +81,6 @@ Confirm that the revision:
 - passes language checks appropriate to the target language, including referents, tense, countability, articles, spelling, and parallel structure in English;
 - contains no placeholders or review dialogue intended only for the editor.
 
-Report the word count when relevant, the main generalized changes, and any unresolved factual or interpretive uncertainty. For file-based iterations, follow the project's version rules and retain a recoverable prior candidate; a submitted or formally circulated artifact needs a separate revision. When the user is completing an active assessment, do not label an unconfirmed answer as officially correct, submitted, or graded.
+Open the report with any unresolved factual or interpretive uncertainty, missing material and decision left to the user; then give the word count when relevant and the main generalized changes. For file-based iterations, follow the project's version rules and retain a recoverable prior candidate; a submitted or formally circulated artifact needs a separate revision. When the user is completing an active assessment, do not label an unconfirmed answer as officially correct, submitted, or graded.
 
 When the user asks for text to copy into a submission field, return the complete adopted body without editor dialogue or internal records inside it. Combine a requested sentence replacement with the adopted baseline exactly; do not regenerate accepted passages in the process.
