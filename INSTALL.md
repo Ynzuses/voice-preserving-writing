@@ -1,6 +1,6 @@
 # Voice-Preserving Writing: installation and deployment
 
-This guide uses the Vercel `skills` CLI behind [skills.sh](https://skills.sh/docs/cli). Commands pin the installer to `skills@1.7.4`; the product tag is `v1.1.0`. These are independent versions. Remote commands require the repository and tag to have been published. Before that, use the local-directory route below.
+This guide uses the Vercel `skills` CLI behind [skills.sh](https://skills.sh/docs/cli). Commands pin the installer to `skills@1.7.4`; the product tag is `v1.1.1`. These are independent versions. Remote commands require the repository and tag to have been published. Before that, use the local-directory route below.
 
 ## 1. Prepare the environment and inspect existing installations
 
@@ -19,8 +19,8 @@ The first npx run may ask to download the CLI. Inspect existing Skills with the 
 ## 2. Inspect members, then install
 
 ```sh
-npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.0 --list
-npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.0 --skill "*" --agent codex
+npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.1 --list
+npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.1 --skill "*" --agent codex
 ```
 
 For Claude Code, use `--agent claude-code` instead of `--agent codex`; the destinations are listed in the table below.
@@ -30,11 +30,11 @@ Expect **2** members: `voice-preserving-writing` and `prose-humanizer`. `--skill
 To select one member or install the group for your user account:
 
 ```sh
-npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.0 --skill voice-preserving-writing --agent codex
-npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.0 --skill "*" --agent codex --global
+npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.1 --skill voice-preserving-writing --agent codex
+npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.1 --skill "*" --agent codex --global
 ```
 
-`--global` makes the installation available across projects; omitting it selects the current project. Keep double quotes around the star in PowerShell and common Unix shells. `/tree/v1.1.0` selects the Git tag. Do not append `@1.1.0` to a repository shorthand to mean a product version: the CLI also uses `@` to select a Skill.
+`--global` makes the installation available across projects; omitting it selects the current project. Keep double quotes around the star in PowerShell and common Unix shells. `/tree/v1.1.1` selects the Git tag. Do not append `@1.1.1` to a repository shorthand to mean a product version: the CLI also uses `@` to select a Skill.
 
 ## 3. Choose an agent and installation method
 
@@ -49,7 +49,7 @@ The CLI supports symbolic links and copies. Add `--copy` when links are unavaila
 
 ## 4. Use a release ZIP or local checkout
 
-Download `voice-preserving-writing-1.1.0.zip`, verify it against the companion `.sha256` file, and extract it. A complete checkout of the fixed tag also works. Install the member directories rather than treating the whole repository as one Skill. Replace this example with the actual extracted group directory:
+Download `voice-preserving-writing-1.1.1.zip`, verify it against the companion `.sha256` file, and extract it. A complete checkout of the fixed tag also works. Install the member directories rather than treating the whole repository as one Skill. Replace this example with the actual extracted group directory:
 
 ```sh
 npx skills@1.7.4 add "./voice-preserving-writing" --list

@@ -2,7 +2,7 @@
 name: voice-preserving-writing
 description: "Draft from user-supplied material or revise academic and professional prose while preserving the writer's reasoning and voice. Use for drafts, notes, approved sources, rubric-based short answers, feedback or explicit voice evidence. Do not use it to evade authorship checks or conceal generated text."
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Voice-Preserving Writing
@@ -41,7 +41,7 @@ For a final pass on finished text, `prose-humanizer` from the same group can rem
 
 ## Calibrate from User Edits
 
-For comments, tracked changes or representative rewrites, read [calibration-and-translation.md](references/calibration-and-translation.md). Judge whether each change is factual, logical, a stable voice preference, or locally suitable before generalizing it across unannotated passages. Do not turn a small proofreading request into a whole-document style analysis.
+For comments, tracked changes, representative rewrites, deleted paragraphs or reverted edits, read [calibration-and-translation.md](references/calibration-and-translation.md). Judge whether each change is factual, logical, a stable voice preference, or locally suitable before generalizing it across unannotated passages. Do not turn a small proofreading request into a whole-document style analysis.
 
 For successive revision rounds or marked passages, read the iteration section of [results-and-iteration.md](references/results-and-iteration.md). For a short report containing methods, numbers and judgments, also read its results section. Preserve accepted wording unless the diagnosis calls for changing it; judge each revision by an observable improvement, not by how much text changed.
 
@@ -54,7 +54,7 @@ For successive revision rounds or marked passages, read the iteration section of
 5. Apply accepted user-edit patterns across the document. Then revise in this order: content and logic, evidence and claim strength, paragraph order, terminology and referents, sentence-level expression, and finally formatting.
 6. Preserve voice deliberately. Keep the user's preferred directness, point of view, degree of hedging, and ordinary vocabulary where clear. Replace wording that is inaccurate, ambiguous, ungrammatical, repetitive, inflated, or mismatched to the reader. Avoid generic ceremonial openings, polished filler, automatic three-part lists, dense nominalizations, and transitions that announce no real relation.
 7. Introduce specialist terminology only when it adds precision. At first functional use, pair the established term with a plain-language explanation when needed. Do not pack every available keyword into a short answer or mimic source wording beyond necessary terminology and short quotations.
-8. Read the revised text once as the intended reader. Confirm that each paragraph answers a real question, advances naturally from the previous one, and explains why the information matters rather than merely listing it.
+8. Read the revised text once as the intended reader. Confirm that each paragraph answers a real question, advances naturally from the previous one, and explains why the information matters rather than merely listing it. For a count, choice or cause that the answer depends on, ask how else a reader who has seen only this text could understand it. If that reading changes which cases count or why an outcome differs, state the missing fact where it is first needed. Keep the user's own ways of supplying such facts, such as stating a reason directly or adding a premise in parentheses.
 
 ## Translation from a Finalized Source
 

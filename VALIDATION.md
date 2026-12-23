@@ -1,4 +1,8 @@
-# Verification scope for 1.1.0
+# Verification scope for 1.1.1
+
+## Patch 1.1.1: instruction refinements
+
+Version 1.1.1 changes member instructions, one reference file, release documentation and version metadata. `check_prose.py`, its tests, lexicons and pattern references are byte-identical to 1.1.0. The 18 unit tests and official Skill quick validation for both members were re-run on the source and on an independent candidate copy. No model-behavior evaluation was run for this patch; the 1.1.0 evaluation below concerns the previous instructions.
 
 ## Minor release 1.1.0: prose-humanizer
 

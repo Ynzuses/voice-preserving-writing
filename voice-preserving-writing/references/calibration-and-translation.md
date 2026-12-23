@@ -18,6 +18,14 @@ Build a compact working profile from repeated signals: directness, usual sentenc
 
 Search the entire relevant text for justified analogues, including headings, opening and closing paragraphs, lists, captions, and short summaries. Generalize the intent only where the same semantic defect occurs; do not mechanically copy wording or indiscriminately rewrite passages that already work. Preserve authoritative factual corrections, while improving the literal wording when clarity or evidence requires it. Briefly report any important example that was not generalized and why.
 
+### Deleted paragraphs
+
+When the user deletes a whole paragraph, first list what it carried for the rest of the text: definitions, transitions, items of an enumeration, and content that later sentences refer back to. The user decides what the text includes, so the cut normally stands. Repair each break it leaves without restoring the deleted content: rephrase an enumeration that no longer matches (“finally” after a removed third point), define a term again at its next first use, and rewrite a sentence that still points back. A cut of correct but secondary material is also evidence that the user wants fewer, more focused points; weigh it before adding similar material elsewhere.
+
+### Reverted edits
+
+When the user reverts one of your edits, record the reverted wording as the user's choice for this document and do not propose the same change again in later rounds. The same applies when the user rewrites your sentence back into a form you had changed, for example restating a planned step as a personal judgment with their own reason. If you believe the reverted wording misstates a fact or an existing decision, say so once, give both versions, and accept the user's choice.
+
 ## Translation from a Finalized Source
 
 Translate the argument rather than individual sentences. Once the user designates one language version as final, make it the content authority. An older target-language draft may supply already-validated terminology, citations, or formatting, but it must not override the finalized source.

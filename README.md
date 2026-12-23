@@ -16,8 +16,8 @@ For academic and professional drafting, revision, and translation grounded in su
 Run this from the project where you want to use the group:
 
 ```sh
-npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.0 --skill "*" --agent codex
-npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.0 --skill "*" --agent claude-code
+npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.1 --skill "*" --agent codex
+npx skills@1.7.4 add https://github.com/Ynzuses/voice-preserving-writing/tree/v1.1.1 --skill "*" --agent claude-code
 ```
 
 Each line selects every member for one agent (Codex or Claude Code) and defaults to the current project. Add `--list` to inspect available members or `--global` for user-wide installation. Use `--skill <skill-name>` to select one member, or choose another supported target such as `--agent claude-code`. Keep the first installation interactive so you can review its destination. Use `--copy` if symbolic links are unavailable.
@@ -42,7 +42,7 @@ Do not infer a complete author identity or style from absent evidence. Neither S
 
 ## Versions, support, and license
 
-`1.0.0` is this group's first stable contract; `1.1.0` adds `prose-humanizer`. Read [MIGRATION.md](MIGRATION.md) before replacing an older installation and [RELEASE_NOTES.md](RELEASE_NOTES.md) for this release. Compatibility and verification limits are documented in [STABILITY.md](STABILITY.md) and [VALIDATION.md](VALIDATION.md).
+`1.0.0` is this group's first stable contract; `1.1.0` adds `prose-humanizer`; `1.1.1` refines how both members handle deleted paragraphs, reverted edits and counts that lose their source. Read [MIGRATION.md](MIGRATION.md) before replacing an older installation and [RELEASE_NOTES.md](RELEASE_NOTES.md) for this release. Compatibility and verification limits are documented in [STABILITY.md](STABILITY.md) and [VALIDATION.md](VALIDATION.md).
 
 Optional companion groups: `office-authoring-suite`, `research-skills-suite`. They are independent distributions and are not installed with this group. When reporting a problem, include agent/CLI versions, reproducible steps, errors, and a synthetic example. Remove credentials, personal data, and unpublished material.
 

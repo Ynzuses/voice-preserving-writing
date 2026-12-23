@@ -14,6 +14,10 @@ Measured findings from larashero3-dotcom/lieflat-less-ai-tone (CC BY-NC 4.0) are
 
 The calibration corpus and the evaluation records (synthetic cases, all arm outputs and judge scores) are kept by the maintainer and are not distributed. Published academic texts in the corpus are used only for aggregate rates; no passage from them appears in this distribution. All examples in the references are synthetic.
 
+## Instruction refinements (1.1.1)
+
+The 1.1.1 changes generalize a maintainer's revision rounds on research writing, in which the maintainer deleted a paragraph, reverted agent edits and supplied missing premises in parentheses. Only the repair rules are kept. No document text, paper, number or reviewer wording is included, and no external source was used.
+
 ## Pre-stable provenance record
 
 # Source boundary

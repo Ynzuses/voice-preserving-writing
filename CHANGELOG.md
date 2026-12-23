@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 - 2026-12-23
+
+Patch release; instructions only. `voice-preserving-writing`: when the user deletes a whole paragraph, the calibration reference has the agent list what the paragraph carried (definitions, transitions, enumeration items, content referred back to), accept the cut and repair those breaks without restoring the content; a reverted edit is recorded as the user's choice for that document and not proposed again, with one note allowed when the reverted wording misstates a fact. The final read as the reader now asks how else a reader could understand a count, choice or cause, and keeps the user's own ways of supplying a missing premise. `prose-humanizer`: a kept number whose list or population is no longer stated is reported as a gap for the drafting step; a `compare` FAIL is acceptable for an addition the user asked for, such as a supplied link, as well as for a requested cut. Scripts, tests, pattern IDs and options are unchanged.
+
 ## 1.1.0 - 2026-12-14
 
 Minor release. Adds the `prose-humanizer` member: a final-pass editor for finished Chinese and English academic and formal prose that removes AI-associated patterns with minimal, rule-backed edits. It ships pattern references for both languages, measured "not a reason to change" decisions, two lexicons and a standard-library checker (`check_prose.py audit` and `compare`) with unit tests. `voice-preserving-writing` changes only its version metadata and one optional composition sentence. Third-party MIT notices for derived lexicon entries are retained in `LICENSES/`. Both members now open their report with unresolved uncertainty, missing material and decisions left to the user, and the installation guide shows how to add that reporting rule to an agent's user-level instructions.

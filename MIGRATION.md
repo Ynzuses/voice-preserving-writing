@@ -1,3 +1,7 @@
+# Upgrading to 1.1.1
+
+1.1.1 is a patch. It changes instructions only: no Skill ID, script, option, pattern ID or output field changes, and `check_prose.py` is byte-identical to 1.1.0. Replace both member directories; nothing else needs migrating.
+
 # Upgrading to 1.1.0
 
 1.1.0 adds the `prose-humanizer` member. No Skill ID, behavior or interface of `voice-preserving-writing` changes; its SKILL.md gains a version line and one optional sentence. Installing with `--skill "*"` now installs both members. To keep only the original member, install with `--skill voice-preserving-writing`. Neither member depends on the other.
